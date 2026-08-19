@@ -4,17 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drop-in Component Demo</title>
-
-  <!-- 1. Import the Web Component script -->
   <script type="module" src="./custom-hero.js"></script>
 </head>
-<body>
+<body style="background-color: #030712; padding: 2rem;">
 
-  <!-- 2. Use the tag anywhere inside HTML -->
   <custom-hero 
+    badge="🚀 Web Components 2.0"
     title="Custom UI in 10 Seconds" 
-    subtitle="No Tailwind required. No broken styles." 
-    cta-text="Test Early Access">
+    subtitle="No Tailwind required. No broken styles. Drop clean UI straight into your code." 
+    cta-text="Test Early Access"
+    secondary-text="View Docs">
   </custom-hero>
 
 </body>
